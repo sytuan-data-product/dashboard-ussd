@@ -1,0 +1,6 @@
+/* Basic overrides + tiny helpers */
+:root{--brand-red:#c8102e}
+body{background:linear-gradient(180deg,#fbfbfd 0%, #f8fafc 100%)}
+.card{background:white;border-radius:12px;box-shadow:0 8px 24px rgba(16,24,40,0.06)}
+.kpi-value{font-weight:700}
+.small-muted{color:#64748b}
